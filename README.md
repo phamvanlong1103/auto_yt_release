@@ -1,2 +1,2 @@
 # auto_yt_release
-Latest version: `1.0.89` (`a3badf5b5f86`)
+Latest version: `1.0.90` (`fa441a5f16c7`)
